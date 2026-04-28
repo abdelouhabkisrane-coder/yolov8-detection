@@ -1,0 +1,5 @@
+yolov8m.pt
+__pycache__/
+*.pyc
+yolo_env/
+runs/
